@@ -3,9 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Личное портфолио фронтенд-разработчика: проекты на HTML5 и Modern CSS">
-  <title>Имя Фамилия — Frontend-разработчик</title>
-  <!-- Используем относительный путь без начального слэша для корректной работы в /portfolio/ -->
+  <meta name="description" content="Портфолио Артёма Кузнецова: проекты на HTML5 и Modern CSS, проектирование веб-интерфейсов">
+  <title>Артём Кузнецов — Frontend-разработчик</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -15,7 +14,7 @@
     <div class="container site-header__inner">
       <a class="brand" href="#top" aria-label="На главную">
         <span class="brand__mark" aria-hidden="true"></span>
-        <span class="brand__name">Имя Фамилия</span>
+        <span class="brand__name">Артём Кузнецов</span>
       </a>
 
       <nav class="site-nav" aria-label="Основная навигация">
@@ -31,18 +30,17 @@
   </header>
 
   <main id="main-content">
-    <!-- Hero-блок с художественным портретом -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="container hero__grid">
         <div class="hero__content">
           <p class="hero__eyebrow">Frontend Developer &bull; HTML5 &amp; Modern CSS</p>
-          <h1 class="hero__title" id="hero-title">Имя Фамилия — создаю быстрые и доступные веб-интерфейсы</h1>
+          <h1 class="hero__title" id="hero-title">Артём Кузнецов — создаю структурированные и доступные веб-интерфейсы</h1>
           <p class="hero__lead">
-            Проектирую семантическую вёрстку, адаптивные дизайн-системы и интерфейсы, одинаково удобные на экране смартфона 320px и широком мониторе.
+            Проектирую семантическую вёрстку, адаптивные сетки и интерфейсы на современном CSS, которые одинаково стабильно работают на экране 320px и широком мониторе.
           </p>
           <div class="hero__actions">
             <a class="button button--primary" href="#projects">Смотреть проекты</a>
-            <a class="button button--ghost" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub профиль</a>
+            <a class="button button--ghost" href="https://github.com/arciemkv" target="_blank" rel="noopener noreferrer">GitHub профиль</a>
           </div>
         </div>
 
@@ -51,42 +49,40 @@
             <source srcset="images/portrait.webp" type="image/webp">
             <img
               src="images/portrait.jpg"
-              alt="Художественный портрет автора портфолио"
+              alt="Портрет Артёма Кузнецова в технике сухой пастели"
               width="480"
               height="600"
               decoding="async"
               fetchpriority="high"
             >
           </picture>
-          <figcaption class="hero__caption">Портрет в технике Soft Pastel / авторская графика</figcaption>
+          <figcaption class="hero__caption">Портрет в технике Soft Pastel</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- Секция «Обо мне» -->
     <section class="section" id="about" aria-labelledby="about-title">
       <div class="container about__layout">
         <h2 class="section__title" id="about-title">Обо мне и бэкграунд</h2>
         <div class="about__text">
           <p>
-            Расскажите здесь о своём пути во фронтенд-разработке и о том, как ваш предыдущий опыт (в аналитике, естественных науках, менеджменте, логистике или другой сфере) помогает вам мыслить системно, проектировать понятную архитектуру интерфейсов и внимательно относиться к деталям.
+            Более трёх лет работаю с информационными системами и базами данных в роли администратора и тестировщика: проектирую права доступа, проверяю целостность данных, составляю технические задания для разработчиков и пишу пользовательскую документацию. Параллельно прохожу переподготовку в ИТИУ БГУ по специальности «Проектирование ПО информационных систем».
           </p>
           <p>
-            Во втором семестре планирую развивать это портфолио, добавляя интерактивные веб-приложения на современном JavaScript и работе с внешними API.
+            Этот опыт напрямую усиливает меня во фронтенде: привычка мыслить системно помогает выстраивать предсказуемую архитектуру стилей и семантики, а бэкграунд тестировщика — заранее замечать краевые случаи вроде переполнения сетки на 320px, сломанного фокуса с клавиатуры или нечитаемого контраста. Во втором семестре дополню портфолио интерактивными приложениями на JavaScript.
           </p>
         </div>
 
-        <!-- Отдельный технический стресс-тест переполнения (для уровня PRO) -->
-        <aside class="stress-box" aria-label="Технический тест переноса длинных строк">
-          <h3 class="stress-box__title">Тест устойчивости сетки (320px)</h3>
+        <aside class="stress-box" aria-label="Краткая справка и ссылки">
+          <h3 class="stress-box__title">Краткая справка</h3>
           <p class="stress-box__token">
-            ContainerQueriesAndCascadeLayersArchitectureVerificationToken2026
+            Минск &bull; ИТИУ БГУ, группа ППОИС-2609 &bull; Репозиторий:
+            <a href="https://github.com/arciemkv/portfolio" target="_blank" rel="noopener noreferrer">https://github.com/arciemkv/portfolio</a>
           </p>
         </aside>
       </div>
     </section>
 
-    <!-- Секция «Проекты» (минимум 4 карточки, 4-я — анонс пет-проекта) -->
     <section class="section section--alt" id="projects" aria-labelledby="projects-title">
       <div class="container">
         <div class="section__header">
@@ -101,30 +97,34 @@
               <div class="project-card__media">
                 <img
                   src="images/project-1.webp"
-                  alt="Превью командного макета ДВИЖ или GYMBY"
-                  width="640"
-                  height="360"
+                  alt="Превью командного макета студии танцев ДВИЖ в Figma"
+                  width="960"
+                  height="540"
                   loading="lazy"
                 >
               </div>
               <div class="project-card__body">
                 <span class="badge">Командный проект</span>
-                <h3 class="project-card__title">Макет «ДВИЖ» / «GYMBY»</h3>
+                <h3 class="project-card__title">Макет студии танцев «ДВИЖ»</h3>
                 <p class="project-card__desc">
-                  Адаптивная вёрстка коммерческого лендинга по дизайн-макету Figma с использованием дизайн-токенов и командной работы в Git.
+                  Командный адаптивный дизайн-макет в Figma для танцевальной студии в Минске с системой компонентов, интерактивным прототипом и документацией для передачи в разработку.
                 </p>
                 <dl class="project-meta">
                   <div class="project-meta__item">
-                    <dt>Роль</dt>
-                    <dd>Разработка секций и ревью PR</dd>
+                    <dt>Команда</dt>
+                    <dd>А. Корзун (тим-лид), А. Кузнецов</dd>
                   </div>
                   <div class="project-meta__item">
-                    <dt>Стек</dt>
-                    <dd>HTML5, CSS Grid, Flexbox</dd>
+                    <dt>Моя роль</dt>
+                    <dd>Pricing, Teachers, Contacts, Footer, handoff</dd>
+                  </div>
+                  <div class="project-meta__item">
+                    <dt>Инструменты</dt>
+                    <dd>Figma, Auto Layout, Git/PR</dd>
                   </div>
                 </dl>
                 <div class="project-card__footer">
-                  <a class="project-card__link" href="https://github.com/" target="_blank" rel="noopener noreferrer">Код на GitHub &rarr;</a>
+                  <a class="project-card__link" href="https://github.com/fufaev/figma-lesson1/tree/main/Korzun_team" target="_blank" rel="noopener noreferrer">Материалы на GitHub &rarr;</a>
                 </div>
               </div>
             </article>
@@ -136,9 +136,9 @@
               <div class="project-card__media">
                 <img
                   src="images/project-2.webp"
-                  alt="Превью проекта Dashboard на Flexbox"
-                  width="640"
-                  height="360"
+                  alt="Превью аналитической панели управления BSU_Platform на CSS Flexbox"
+                  width="960"
+                  height="540"
                   loading="lazy"
                 >
               </div>
@@ -146,20 +146,20 @@
                 <span class="badge">Интерфейс</span>
                 <h3 class="project-card__title">Аналитический Dashboard</h3>
                 <p class="project-card__desc">
-                  Панель управления с гибкой раскладкой виджетов, карточками метрик и адаптивной навигацией на базе Flexbox.
+                  Панель мониторинга платформы с карточками статуса, метриками нагрузки и логами, построенная исключительно средствами CSS Flexbox с защитой от переполнения и клавиатурной доступностью.
                 </p>
                 <dl class="project-meta">
                   <div class="project-meta__item">
                     <dt>Фокус</dt>
-                    <dd>Компонентная раскладка</dd>
+                    <dd>Гибкая раскладка и A11y</dd>
                   </div>
                   <div class="project-meta__item">
                     <dt>Стек</dt>
-                    <dd>Semantic HTML, Flexbox</dd>
+                    <dd>Semantic HTML5, CSS Flexbox</dd>
                   </div>
                 </dl>
                 <div class="project-card__footer">
-                  <a class="project-card__link" href="https://github.com/" target="_blank" rel="noopener noreferrer">Код на GitHub &rarr;</a>
+                  <a class="project-card__link" href="https://github.com/arciemkv/css_lesson_10/tree/homework-10/Кузнецов_Артём_ППОИС2609" target="_blank" rel="noopener noreferrer">Код на GitHub &rarr;</a>
                 </div>
               </div>
             </article>
@@ -170,23 +170,23 @@
             <article class="project-card">
               <div class="project-card__media">
                 <img
-                  src="images/project-1.webp"
-                  alt="Превью коммерческой витрины на CSS Grid"
-                  width="640"
-                  height="360"
+                  src="images/project-3.webp"
+                  alt="Превью коммерческой витрины студии танцев ДВИЖ на CSS Grid"
+                  width="960"
+                  height="540"
                   loading="lazy"
                 >
               </div>
               <div class="project-card__body">
-                <span class="badge">Каталог</span>
-                <h3 class="project-card__title">Коммерческая витрина</h3>
+                <span class="badge">Витрина</span>
+                <h3 class="project-card__title">Коммерческая витрина «ДВИЖ»</h3>
                 <p class="project-card__desc">
-                  Адаптивный каталог товаров без медиазапросов на базе CSS Grid, `auto-fit` и современных функций размеров.
+                  Адаптивная страница и витрина карточек на базе CSS Grid с функцией <code>repeat(auto-fit, minmax(...))</code>, индивидуальными дизайн-токенами в <code>:root</code> и выравниванием кнопок через Flexbox.
                 </p>
                 <dl class="project-meta">
                   <div class="project-meta__item">
                     <dt>Фокус</dt>
-                    <dd>Резиновая сетка без брейкпоинтов</dd>
+                    <dd>Резиновая сетка без переполнения</dd>
                   </div>
                   <div class="project-meta__item">
                     <dt>Стек</dt>
@@ -194,38 +194,38 @@
                   </div>
                 </dl>
                 <div class="project-card__footer">
-                  <a class="project-card__link" href="https://github.com/" target="_blank" rel="noopener noreferrer">Код на GitHub &rarr;</a>
+                  <a class="project-card__link" href="https://github.com/fufaev/css_lesson_11/tree/main/Кузнецов_Артём_ППОИС2609" target="_blank" rel="noopener noreferrer">Код на GitHub &rarr;</a>
                 </div>
               </div>
             </article>
           </div>
 
           <!-- Карточка 4 (Флагманский анонс на 2-й семестр) -->
-          <div class="project-slot project-slot--featured">
+          <div class="project-slot">
             <article class="project-card" data-featured="true">
               <div class="project-card__media">
                 <img
-                  src="images/project-2.webp"
-                  alt="Концепт будущего JavaScript-приложения"
-                  width="640"
-                  height="360"
+                  src="images/project-4.webp"
+                  alt="Концепт будущего тренажёра флеш-карточек Flashcards Trainer"
+                  width="960"
+                  height="540"
                   loading="lazy"
                 >
               </div>
               <div class="project-card__body">
                 <span class="badge badge--accent">Анонс &bull; 2 семестр (JS)</span>
-                <h3 class="project-card__title">Флагманский пет-проект: [Название вашего приложения]</h3>
+                <h3 class="project-card__title">Flashcards Trainer — тренажёр флеш-карточек</h3>
                 <p class="project-card__desc">
-                  Опишите здесь идею интерактивного веб-приложения из вашей предметной области (например, трекер тренировок, визуализатор данных, планировщик бюджета или учебный симулятор), которое вы оживите на JavaScript во втором семестре.
+                  Минималистичный веб-тренажёр для повторения технических терминов и английских слов. Во втором семестре реализую на Vanilla JS переворот карточки по клику, кнопки «Знаю / Повторить», счётчик прогресса сессии и добавление собственных карточек с сохранением в <code>localStorage</code>.
                 </p>
                 <dl class="project-meta">
                   <div class="project-meta__item">
                     <dt>Статус</dt>
-                    <dd>Проектирование архитектуры</dd>
+                    <dd>Проектирование интерфейса</dd>
                   </div>
                   <div class="project-meta__item">
                     <dt>Будущий стек</dt>
-                    <dd>HTML5, Modern CSS, Vanilla JS / API</dd>
+                    <dd>HTML5, Modern CSS, Vanilla JS, LocalStorage</dd>
                   </div>
                 </dl>
                 <div class="project-card__footer">
@@ -238,7 +238,6 @@
       </div>
     </section>
 
-    <!-- Секция «Навыки» -->
     <section class="section" id="skills" aria-labelledby="skills-title">
       <div class="container">
         <h2 class="section__title" id="skills-title">Технический стек и инструменты</h2>
@@ -246,25 +245,25 @@
           <li class="skill-group">
             <h3 class="skill-group__title">Разметка и доступность</h3>
             <ul>
-              <li>Семантический HTML5 и структура документа</li>
-              <li>Доступность с клавиатуры (`:focus-visible`, `skip-link`)</li>
-              <li>Адаптивная графика (`&lt;picture&gt;`, `.webp`)</li>
+              <li>Семантический HTML5 и иерархия документа</li>
+              <li>Навигация с клавиатуры (<code>:focus-visible</code>, <code>skip-link</code>)</li>
+              <li>Адаптивная графика (<code>&lt;picture&gt;</code>, <code>.webp</code>)</li>
             </ul>
           </li>
           <li class="skill-group">
             <h3 class="skill-group__title">Современный CSS</h3>
             <ul>
-              <li>Дизайн-токены (`:root`) и каскадные слои (`@layer`)</li>
-              <li>CSS Grid, Flexbox и Container Queries (`@container`)</li>
+              <li>Дизайн-токены (<code>:root</code>) и каскадные слои (<code>@layer</code>)</li>
+              <li>CSS Grid, Flexbox и Container Queries (<code>@container</code>)</li>
               <li>Нативная вложенность (CSS Nesting)</li>
             </ul>
           </li>
           <li class="skill-group">
-            <h3 class="skill-group__title">Инфраструктура</h3>
+            <h3 class="skill-group__title">Инфраструктура и процессы</h3>
             <ul>
-              <li>Git и командная работа через Pull Requests</li>
-              <li>Публикация и деплой на GitHub Pages</li>
-              <li>Аудит в браузерных DevTools</li>
+              <li>Git, ветвление и работа через Pull Requests</li>
+              <li>Публикация и проверка сайтов на GitHub Pages</li>
+              <li>Аудит вёрстки и контраста в DevTools</li>
             </ul>
           </li>
         </ul>
@@ -275,13 +274,12 @@
   <footer class="site-footer" id="contacts">
     <div class="container site-footer__inner">
       <div>
-        <h2 class="site-footer__title">Открыт(а) к стажировкам и учебным проектам</h2>
-        <p class="site-footer__text">Свяжитесь со мной удобным способом:</p>
+        <h2 class="site-footer__title">Открыт к учебным проектам и стажировкам</h2>
+        <p class="site-footer__text">Связаться со мной можно по почте или через GitHub:</p>
       </div>
       <ul class="contacts-list">
-        <li><a href="mailto:student@example.com">student@example.com</a></li>
-        <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        <li><a href="https://t.me" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+        <li><a href="mailto:kzncff@gmail.com">kzncff@gmail.com</a></li>
+        <li><a href="https://github.com/arciemkv" target="_blank" rel="noopener noreferrer">GitHub (@arciemkv)</a></li>
       </ul>
     </div>
   </footer>
