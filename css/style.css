@@ -46,7 +46,7 @@
 
 @layer tokens {
   :root {
-    /* Палитра (согласуйте --color-accent с оттенком вашего портрета, контраст >= 4.5:1) */
+    /* Палитра согласована с кобальтово-синим акцентом портрета, контраст >= 4.5:1 */
     --color-bg: #f8fafc;
     --color-surface: #ffffff;
     --color-surface-alt: #f1f5f9;
@@ -59,7 +59,7 @@
     --color-accent-soft: #dbeafe;
     --color-accent-contrast: #ffffff;
 
-    /* Типографика (системный стек без внешних зависимостей) */
+    /* Типографика (системный стек без внешних шрифтов) */
     --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
@@ -98,6 +98,15 @@
   a {
     color: var(--color-accent);
     text-underline-offset: 0.2em;
+  }
+
+  code {
+    font-family: var(--font-mono);
+    font-size: 0.875em;
+    padding: 0.1em 0.35em;
+    background-color: var(--color-surface-alt);
+    border-radius: 0.25rem;
+    overflow-wrap: anywhere;
   }
 
   /* Заметный индикатор фокуса для навигации с клавиатуры */
@@ -302,7 +311,7 @@
     padding-top: var(--space-1);
   }
 
-  /* Секция «Обо мне» и технический тест-блок переполнения */
+  /* Секция «Обо мне» и блок краткой справки */
   .about__layout {
     display: grid;
     gap: var(--space-3);
@@ -331,8 +340,8 @@
   .stress-box__token {
     font-family: var(--font-mono);
     font-size: 0.875rem;
-    color: var(--color-accent);
-    /* Защита от горизонтального скролла на 320px */
+    color: var(--color-text);
+    /* Защита от горизонтального скролла на 320px для длинных URL */
     overflow-wrap: anywhere;
   }
 
@@ -350,8 +359,8 @@
     min-width: 0;
   }
 
-  /* Выделение 4-й карточки (анонс флагманского проекта) */
-  .project-slot--featured {
+  /* Выделение 4-й карточки через :has() — на 320px корректно остаётся в 1 колонку */
+  .project-slot:has([data-featured="true"]) {
     grid-column: 1 / -1;
   }
 
@@ -365,9 +374,15 @@
     border-radius: var(--radius-lg);
     overflow: hidden;
     box-shadow: var(--shadow-card);
+    transition: border-color 0.2s ease;
 
     &[data-featured="true"] {
       border-width: 2px;
+      border-color: var(--color-accent);
+    }
+
+    &:hover,
+    &:focus-within {
       border-color: var(--color-accent);
     }
 
@@ -375,6 +390,7 @@
       width: 100%;
       aspect-ratio: 16 / 9;
       object-fit: cover;
+      object-position: top left;
     }
 
     & .project-card__body {
@@ -403,6 +419,7 @@
     & .project-card__link {
       font-weight: 600;
       text-decoration: none;
+      overflow-wrap: anywhere;
 
       &:hover {
         text-decoration: underline;
@@ -423,6 +440,7 @@
       & .project-card__media img {
         height: 100%;
         aspect-ratio: auto;
+        object-position: top left;
       }
     }
   }
@@ -476,7 +494,7 @@
     margin-top: var(--space-3);
   }
 
-   .skill-group {
+  .skill-group {
     padding: var(--space-3);
     background-color: var(--color-surface);
     border: 1px solid var(--color-border);
@@ -525,6 +543,10 @@
     flex-wrap: wrap;
     gap: var(--space-2);
     font-weight: 600;
+
+    & a {
+      overflow-wrap: anywhere;
+    }
   }
 }
 
